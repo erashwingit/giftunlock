@@ -896,7 +896,7 @@ function Step6Review({ form, onPay, loading, error, setPromo, setGiftBox }:
             className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-xs font-bold w-full transition-all hover:scale-[1.01]"
             style={{ background: "#25D366", color: "#FFFFFF" }}
           >
-            💬 Pay ₹{effectiveTotal} via UPI on WhatsApp (+91 88824 14728) →
+            💬 Pay ₹{effectiveTotal} via UPI on WhatsApp (+91 6996 151569) →
           </a>
         </div>
       )}
@@ -1079,7 +1079,7 @@ export default function OrderPage() {
         setLoading(null);
         const reason = response?.error?.description || response?.error?.reason || "Payment was declined or cancelled.";
         console.error("Razorpay payment error:", response?.error);
-        setError(`Payment could not be completed: ${reason}. You can also pay directly via UPI on WhatsApp (+91 88824 14728)!`);
+        setError(`Payment could not be completed: ${reason}. You can also pay directly via UPI on WhatsApp (+91 63961 51569)!`);
       });
 
       setLoading(null);
