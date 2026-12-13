@@ -31,7 +31,7 @@ export default function ReturnPolicyPage() {
           },
           {
             title: "2. 24-Hour On-Arrival Scan & Damage Guarantee",
-            body: `Every product undergoes 3-step quality verification and scan validation prior to dispatch. If your order arrives damaged in transit or the QR code fails to scan on initial arrival, you must report it within 24 hours of delivery. To qualify for a free replacement reprint, share a continuous unboxing video clearly displaying the package label and the scanning test on WhatsApp (+91-8882414728) along with your Order ID. Once verified, a replacement will be printed and shipped at zero additional cost.`,
+            body: `Every product undergoes 3-step quality verification and scan validation prior to dispatch. If your order arrives damaged in transit or the QR code fails to scan on initial arrival, you must report it within 24 hours of delivery. To qualify for a free replacement reprint, share a continuous unboxing video clearly displaying the package label and the scanning test on WhatsApp (+91-6396151569) along with your Order ID. Once verified, a replacement will be printed and shipped at zero additional cost.`,
           },
           {
             title: "3. Cancellations",
@@ -43,7 +43,7 @@ export default function ReturnPolicyPage() {
           },
           {
             title: "5. Contact & Support",
-            body: `For all replacement, order status, or delivery inquiries, reach our team directly on WhatsApp: +91-8882414728 (orders@giftunlock.in). Please have your 8-character Order ID ready.`,
+            body: `For all replacement, order status, or delivery inquiries, reach our team directly on WhatsApp: +91-6396151569 (orders@giftunlock.in). Please have your 8-character Order ID ready.`,
           },
         ].map(({ title, body }) => (
           <section key={title} className="space-y-2">
