@@ -27,11 +27,11 @@ export default function RefundPage() {
         {[
           {
             title: "1. Cancellations",
-            body: `Because every order is custom-personalised and production begins shortly after payment, cancellations are strictly accepted within 2 hours of order placement. To cancel, contact us immediately on WhatsApp: +91-8882414728 with your Order ID. Cancellations requested after digital processing has started cannot be accepted.`,
+            body: `Because every order is custom-personalised and production begins shortly after payment, cancellations are strictly accepted within 2 hours of order placement. To cancel, contact us immediately on WhatsApp: +91-6396151569 with your Order ID. Cancellations requested after digital processing has started cannot be accepted.`,
           },
           {
             title: "2. Replacements — Damaged or Non-Functional on Arrival",
-            body: `Every item is 3-step scanned and quality checked prior to shipping. If your product arrives physically damaged in transit or the QR code fails to scan upon arrival, report it within 24 hours of delivery with continuous unboxing & scan test video proof on WhatsApp (+91-8882414728). Once verified, a replacement reprint will be issued free of cost. Due to the custom-printed nature of the goods, physical returns for non-defective items are not accepted.`,
+            body: `Every item is 3-step scanned and quality checked prior to shipping. If your product arrives physically damaged in transit or the QR code fails to scan upon arrival, report it within 24 hours of delivery with continuous unboxing & scan test video proof on WhatsApp (+91-6396151569). Once verified, a replacement reprint will be issued free of cost. Due to the custom-printed nature of the goods, physical returns for non-defective items are not accepted.`,
           },
           {
             title: "3. Refunds — Wrong Item Shipped",
@@ -51,7 +51,7 @@ export default function RefundPage() {
           },
           {
             title: "7. Contact & Support",
-            body: `For all order inquiries, replacements, or support, reach us on WhatsApp: +91-8882414728 (orders@giftunlock.in). Please include your Order ID.`,
+            body: `For all order inquiries, replacements, or support, reach us on WhatsApp: +91-6396151569 (orders@giftunlock.in). Please include your Order ID.`,
           },
         ].map(({ title, body }) => (
           <section key={title} className="space-y-2">
