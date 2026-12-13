@@ -888,7 +888,7 @@ function Step6Review({ form, onPay, loading, error, setPromo, setGiftBox }:
             </div>
           </div>
           <a
-            href={`https://wa.me/918882414728?text=${encodeURIComponent(
+            href={`https://wa.me/916396151569?text=${encodeURIComponent(
               `Hi GiftUnlock team! I'm placing an order for ${form.productType} (${form.tier || "QR Classic"}) and would like to pay ₹${effectiveTotal} directly via UPI. Customer: ${form.customerName}, Phone: ${form.customerPhone}`
             )}`}
             target="_blank"
